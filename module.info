@@ -1,0 +1,6 @@
+desc=CrowdSec
+longdesc=Monitor and manage the local CrowdSec Security Engine : alerts, decisions, remediation metrics, stack health, hub, allowlists and notifications, read straight from cscli.
+category=net
+version=2.0
+os_support=*-linux
+depends=

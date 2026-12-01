@@ -1,0 +1,14 @@
+cscli_path=/usr/bin/cscli
+crowdsec_dir=/etc/crowdsec
+services=crowdsec crowdsec-firewall-bouncer
+default_period=24h
+page_size=30
+max_alerts=5000
+top_n=5
+test_ip_ranges=192.0.2.0/24 198.51.100.0/24 203.0.113.0/24
+exclude_test=1
+surge_factor=3
+surge_min=10
+heartbeat_mins=5
+pull_mins=10
+log_lines=200

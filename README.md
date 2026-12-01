@@ -13,6 +13,14 @@ Requirements : Webmin 2.680 or later (it uses the card, stats, badge, dialog
 and dropdown widgets of `ui-lib.pl`), CrowdSec 1.6.8 or later (allowlists), and
 the JSON::XS or JSON::PP Perl module.
 
+## Repository layout
+
+| Path | What it is |
+|---|---|
+| `crowdsec2.wbm.gz` | The installable module package |
+| `crowdsec2/` | The module source, installed as `/usr/libexec/webmin/crowdsec2` |
+| `build.sh` | Rebuilds `crowdsec2.wbm.gz` from `crowdsec2/` |
+
 ## Pages
 
 | Page | What it shows and does | Where the data comes from |
@@ -56,8 +64,8 @@ file**, and choose it. After changing the code, rebuild it with `./build.sh`.
 
 ### By linking a checkout (for development)
 
-    git clone <this repo> /opt/webmin-crowdsec2
-    ln -s /opt/webmin-crowdsec2 /usr/libexec/webmin/crowdsec2
+    git clone https://github.com/worthypants/CrowdSec_Webmin_v2.git /opt/webmin-crowdsec2
+    ln -s /opt/webmin-crowdsec2/crowdsec2 /usr/libexec/webmin/crowdsec2
     rm -f /etc/webmin/module.infos.cache
 
 Then grant the module to your Webmin user (**Webmin Users → <user> → Available
@@ -83,6 +91,7 @@ change is recorded in the Webmin actions log.
 
 ## Testing
 
+    cd crowdsec2
     for f in *.pl *.cgi; do perl -I/usr/libexec/webmin -c $f; done
 
 Then open each page in both the Authentic and Framed themes.

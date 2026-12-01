@@ -48,12 +48,11 @@ reports stay in the online console; the module links to them.
 
 ## Install
 
-### From a package
+### From the package
 
-    ./build.sh
-
-then in Webmin : **Webmin Configuration → Webmin Modules → Install Module →
-From uploaded file**, and choose `crowdsec2.wbm.gz`.
+Download [`crowdsec2.wbm.gz`](crowdsec2.wbm.gz?raw=1), then in Webmin :
+**Webmin Configuration → Webmin Modules → Install Module → From uploaded
+file**, and choose it. After changing the code, rebuild it with `./build.sh`.
 
 ### By linking a checkout (for development)
 
